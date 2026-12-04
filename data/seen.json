@@ -818,9 +818,37 @@
       "matched": false,
       "org": "贵州电网有限责任公司",
       "title": "贵州电网公司服务类2027-2028年非生产场所消防设施维护保养、非生产场所消防设施维修改造公开招标延长有效期的公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200452754.jhtml": {
+      "date": "2026-12-03",
+      "first_seen": "2026-12-04T09:38:49+08:00",
+      "matched": false,
+      "org": "物流服务中心",
+      "title": "南网储能公司采购计划（2026年12月发布）"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200452756.jhtml": {
+      "date": "2026-12-03",
+      "first_seen": "2026-12-04T09:38:49+08:00",
+      "matched": false,
+      "org": "物流服务中心",
+      "title": "南网储能公司采购计划（2026年12月发布）"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200452757.jhtml": {
+      "date": "2026-12-03",
+      "first_seen": "2026-12-04T09:38:49+08:00",
+      "matched": true,
+      "org": "南方电网供应链科技（广东）有限公司",
+      "title": "广州供电局2026年第六批报废物资拍卖公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200452916.jhtml": {
+      "date": "2026-12-03",
+      "first_seen": "2026-12-04T09:38:49+08:00",
+      "matched": false,
+      "org": "产品研发部",
+      "title": "2026年南方电网绿能科技（广东）有限公司 大型排涝车皮卡底盘寻源公告"
     }
   },
   "pending": [],
-  "updated_at": "2026-12-03T06:16:55+08:00",
+  "updated_at": "2026-12-04T09:38:49+08:00",
   "version": 1
 }
