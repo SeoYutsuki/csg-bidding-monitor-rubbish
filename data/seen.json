@@ -846,9 +846,79 @@
       "matched": false,
       "org": "产品研发部",
       "title": "2026年南方电网绿能科技（广东）有限公司 大型排涝车皮卡底盘寻源公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200452978.jhtml": {
+      "date": "2026-12-04",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": true,
+      "org": "南方电网供应链科技（广东）有限公司",
+      "title": "南方电网综合能源（广州）有限公司赤水分公司报废物资拍卖会"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200452985.jhtml": {
+      "date": "2026-12-04",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": false,
+      "org": "采购服务中心",
+      "title": "南网超高压公司采购计划 （2026年12月第一批发布）"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200452987.jhtml": {
+      "date": "2026-12-04",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": false,
+      "org": "广西博联信息通信技术有限责任公司",
+      "title": "广西博联信息通信技术有限责任公司变电站智能辅控系统寻源项目寻源公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200453119.jhtml": {
+      "date": "2026-12-04",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": false,
+      "org": "贵州送变电有限责任公司",
+      "title": "贵州送变电有限责任公司藏东南至粤港澳大湾区±800千伏特高压直流输电工程桂6标混凝土转运服务属地化采购公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200453132.jhtml": {
+      "date": "2026-12-04",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": false,
+      "org": "贵州送变电有限责任公司",
+      "title": "贵州送变电500kV施贤线抗冰加固改造项目黎平站配套工程沥青、透水砖、路缘石、鹅卵石等属地化采购结果公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200453142.jhtml": {
+      "date": "2026-12-04",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": false,
+      "org": "中国南方电网有限责任公司",
+      "title": "南方电网公司2026年12月集团物资采购计划"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200453147.jhtml": {
+      "date": "2026-12-04",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": false,
+      "org": "中国南方电网有限责任公司",
+      "title": "南方电网公司2026年12月集团工程采购计划"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200453182.jhtml": {
+      "date": "2026-12-04",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": true,
+      "org": "南方电网供应链科技（广东）有限公司",
+      "title": "南方电网储能股份有限公司2026年第二批报废物资拍卖公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200453185.jhtml": {
+      "date": "2026-12-05",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": false,
+      "org": "广西博联信息通信技术有限责任公司",
+      "title": "广西博联信息通信技术有限责任公司应用防火墙等寻源项目（二次）寻源公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200453186.jhtml": {
+      "date": "2026-12-05",
+      "first_seen": "2026-12-05T16:39:55+08:00",
+      "matched": false,
+      "org": "广西博联信息通信技术有限责任公司",
+      "title": "广西博联信息通信技术有限责任公司OS2省、地级主站基础软硬件等寻源项目（二次）寻源公告"
     }
   },
   "pending": [],
-  "updated_at": "2026-12-04T09:38:49+08:00",
+  "updated_at": "2026-12-05T16:39:55+08:00",
   "version": 1
 }
