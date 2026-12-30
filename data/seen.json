@@ -1400,6 +1400,13 @@
       "org": "南方电网供应链科技（广东）有限公司",
       "title": "深圳供电局有限公司2027年第1至3批报废物资拍卖公告"
     },
+    "https://www.bidding.csg.cn/ggxx/1200456500.jhtml": {
+      "date": "2026-12-29",
+      "first_seen": "2026-12-30T15:31:29+08:00",
+      "matched": false,
+      "org": "中国南方电网有限责任公司",
+      "title": "南方电网公司2027年1月集团工程采购计划"
+    },
     "https://www.bidding.csg.cn/ggxx/1200456607.jhtml": {
       "date": "2026-12-29",
       "first_seen": "2026-12-29T15:50:38+08:00",
@@ -1413,9 +1420,51 @@
       "matched": true,
       "org": "南方电网供应链科技（广东）有限公司",
       "title": "海南电网公司2026年第九批报废物资拍卖公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200456742.jhtml": {
+      "date": "2026-12-29",
+      "first_seen": "2026-12-30T15:31:29+08:00",
+      "matched": false,
+      "org": "中国南方电网有限责任公司",
+      "title": "南方电网公司2027年1月集团物资采购计划"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200456743.jhtml": {
+      "date": "2026-12-29",
+      "first_seen": "2026-12-30T15:31:29+08:00",
+      "matched": false,
+      "org": "中国南方电网有限责任公司",
+      "title": "南方电网公司2027年1月集团物资采购计划"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200456754.jhtml": {
+      "date": "2026-12-29",
+      "first_seen": "2026-12-30T15:31:29+08:00",
+      "matched": false,
+      "org": "采购服务部",
+      "title": "关于广西南宁五象封闭评标基地智能化改造项目全过程项目管理、监理、造价咨询采购项目采购计划"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200456814.jhtml": {
+      "date": "2026-12-29",
+      "first_seen": "2026-12-30T15:31:29+08:00",
+      "matched": false,
+      "org": "贵州送变电有限责任公司",
+      "title": "贵州送变电有限责任公司2026年1月1日至2026年10月30日在建分包商综合评价结果的公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200456815.jhtml": {
+      "date": "2026-12-29",
+      "first_seen": "2026-12-30T15:31:29+08:00",
+      "matched": false,
+      "org": "贵州送变电有限责任公司",
+      "title": "贵州送变电有限责任公司2026年分包管理人员和分包班组评价结果的公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200456816.jhtml": {
+      "date": "2026-12-29",
+      "first_seen": "2026-12-30T15:31:29+08:00",
+      "matched": false,
+      "org": "贵州送变电有限责任公司",
+      "title": "贵州送变电有限责任公司2026年分包管理人员和分包班组评价结果的公告"
     }
   },
   "pending": [],
-  "updated_at": "2026-12-29T15:50:38+08:00",
+  "updated_at": "2026-12-30T15:31:29+08:00",
   "version": 1
 }
