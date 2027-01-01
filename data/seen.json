@@ -1476,9 +1476,23 @@
       "matched": false,
       "org": "物流服务中心",
       "title": "南网储能股份有限公司2027年1月-2027年3月采购计划（2027年1月发布）"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200457137.jhtml": {
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01T15:48:29+08:00",
+      "matched": false,
+      "org": "采购服务部",
+      "title": "关于发布云南电网有限责任公司2027年度集中采购计划的公告"
+    },
+    "https://www.bidding.csg.cn/ggxx/1200457138.jhtml": {
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01T15:48:29+08:00",
+      "matched": false,
+      "org": "采购服务部",
+      "title": "云南电网公司采购计划 （2027年第一季度）"
     }
   },
   "pending": [],
-  "updated_at": "2026-12-31T15:35:44+08:00",
+  "updated_at": "2027-01-01T15:48:29+08:00",
   "version": 1
 }
